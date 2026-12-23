@@ -1,0 +1,65 @@
+{
+  "id": "inline-widget-studio",
+  "name": "Inline Widget Studio · Deterministic SVG & Visual Cards",
+  "version": "1.0.0",
+  "type": "tool",
+  "description": "Turn structural replies, research benchmarks, and system architectures into crisp, CJK-safe deterministic SVG diagrams and CSP-sanitized offline HTML widget cards. Ported from fatedawn/dsh-client-ui-show-widget & zhixing-b2b-mcp.",
+  "description_i18n": {
+    "zh-CN": "对话可视化小组件与确定性图表工坊：移植自开源项目 dsh-client-ui-show-widget，内置系统提示词驱动「结构化回答优先出图」，支持零乱码中文分层架构图 SVG、科研/评测数据柱状/折线/对比矩阵图、安全沙箱 HTML 卡片与单文件画廊导出，零外链、零第三方依赖。",
+    "en-US": "Visual-first widget & deterministic SVG diagram studio for QwenPaw: CJK-width-aware layered architecture SVGs, publication-grade bar/line/comparison charts, CSP-sanitized standalone HTML cards, and single-file gallery export with zero external dependencies."
+  },
+  "author": "fatedawn",
+  "entry": {
+    "backend": "main.py"
+  },
+  "dependencies": [],
+  "sdk": {
+    "version": "1.2.0",
+    "capabilities": [
+      "tools",
+      "storage",
+      "prompts",
+      "commands",
+      "logging",
+      "extensions"
+    ]
+  },
+  "qwenpaw_version": {
+    "min": "2.3.1",
+    "max": "2.99.0"
+  },
+  "extensions": [
+    {
+      "point": "qwenpaw.doctor",
+      "id": "inline-widget-studio"
+    }
+  ],
+  "meta": {
+    "tools": [
+      {
+        "name": "widget_render_architecture",
+        "description": "Deterministically render a CJK-safe layered system architecture or workflow SVG diagram + standalone HTML card with zero external fonts or CDNs.",
+        "icon": "🗺️",
+        "requires_config": false
+      },
+      {
+        "name": "widget_render_chart",
+        "description": "Render publication-grade deterministic SVG charts (bar, grouped_bar, line, comparison_matrix) for scientific benchmarks, financial metrics, or reports.",
+        "icon": "📈",
+        "requires_config": false
+      },
+      {
+        "name": "widget_show_card",
+        "description": "Sanitize and render a self-contained HTML/SVG visual widget card (strips scripts, inline JS handlers, and javascript: URIs) into workspace storage.",
+        "icon": "🎨",
+        "requires_config": false
+      },
+      {
+        "name": "widget_export_gallery",
+        "description": "Compile rendered workspace widgets into a single-file offline HTML visual report with SHA-256 manifest.",
+        "icon": "🖼️",
+        "requires_config": false
+      }
+    ]
+  }
+}

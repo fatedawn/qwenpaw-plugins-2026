@@ -1,0 +1,64 @@
+{
+  "id": "crawlkit-reader",
+  "name": "CrawlKit Reader & Intel Digest",
+  "version": "1.0.0",
+  "type": "tool",
+  "description": "Zero-key multi-site intelligence collector, SQLite delta/rank-trend tracker, and CJK-aware HTML-to-Markdown noise stripper (45%+ LLM token compression) for QwenPaw. Built on fatedawn/crawlkit & fatedawn/moon-readability.",
+  "description_i18n": {
+    "zh-CN": "零配置多站情报采集与极速网页降噪阅读插件：基于 crawlkit SQLite 增量去重/排名变动引擎与 moon-readability 正文提取算法，支持网页降噪转 Markdown（节省 45%+ Token）、多源快照入库、跨源共振每日简报与 SHA-256 溯源导出。",
+    "en-US": "Zero-key multi-site intelligence collector and fast HTML-to-Markdown readability extractor: incremental SQLite deduplication, rank-delta briefings, cross-source resonance detection, and SHA-256 provenance export."
+  },
+  "author": "fatedawn",
+  "entry": {
+    "backend": "main.py"
+  },
+  "dependencies": [],
+  "sdk": {
+    "version": "1.2.0",
+    "capabilities": [
+      "tools",
+      "storage",
+      "commands",
+      "logging",
+      "extensions"
+    ]
+  },
+  "qwenpaw_version": {
+    "min": "2.3.1",
+    "max": "2.99.0"
+  },
+  "extensions": [
+    {
+      "point": "qwenpaw.doctor",
+      "id": "crawlkit-reader"
+    }
+  ],
+  "meta": {
+    "tools": [
+      {
+        "name": "crawlkit_read_article",
+        "description": "Extract clean, noise-free Markdown, title, and LLM token-compression stats from raw HTML or a live HTTP(S) URL using CJK-aware readability scoring.",
+        "icon": "📰",
+        "requires_config": false
+      },
+      {
+        "name": "crawlkit_ingest_feed",
+        "description": "Ingest a live RSS/Atom/JSON feed URL or inline structured items into persistent SQLite storage with incremental deduplication, entity extraction, and rank snapshots.",
+        "icon": "🕷️",
+        "requires_config": false
+      },
+      {
+        "name": "crawlkit_intel_brief",
+        "description": "Build a structured multi-source intelligence briefing with cross-source resonance detection, snapshot rank-delta diffing (new/rising/falling/dropped), and keyword search.",
+        "icon": "📊",
+        "requires_config": false
+      },
+      {
+        "name": "crawlkit_export_digest",
+        "description": "Export a reproducible Markdown + JSON intelligence digest with SHA-256 provenance checksums into workspace storage.",
+        "icon": "📦",
+        "requires_config": false
+      }
+    ]
+  }
+}

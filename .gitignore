@@ -1,0 +1,10 @@
+.venv/
+_upstream/
+_template_ref/
+__pycache__/
+*.pyc
+.pytest_cache/
+.uv-cache/
+*.sqlite
+*.db
+.env

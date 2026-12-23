@@ -1,0 +1,65 @@
+{
+  "id": "context-baton-handoff",
+  "name": "Context Baton · Session Rollover & Token Saver",
+  "version": "1.0.0",
+  "type": "tool",
+  "description": "Cut long-session AI token burn by 55%–97% without losing constraints, verified decisions, or modified files. Ports fatedawn/context-baton's session FSM, secret redactor, rotation guard, and SHA-256 sealed handoff packets to QwenPaw SDK 1.2.",
+  "description_i18n": {
+    "zh-CN": "长会话上下文接力棒插件：基于开源项目 context-baton，内置会话状态机（FSM 安全切窗检测）、敏感凭据自动脱敏、防重复切窗/冷却护栏、55%–97% Token 省流测算模型与 SHA-256 防篡改交接包，让长任务始终轻量不失忆。",
+    "en-US": "Long-session context rollover & token-saver plugin ported from fatedawn/context-baton: session FSM safety detector, automatic secret redaction, anti-duplicate rotation guard, rollover token-savings estimator, and SHA-256 verified handoff packets."
+  },
+  "author": "fatedawn",
+  "entry": {
+    "backend": "main.py"
+  },
+  "dependencies": [],
+  "sdk": {
+    "version": "1.2.0",
+    "capabilities": [
+      "tools",
+      "storage",
+      "prompts",
+      "commands",
+      "logging",
+      "extensions"
+    ]
+  },
+  "qwenpaw_version": {
+    "min": "2.3.1",
+    "max": "2.99.0"
+  },
+  "extensions": [
+    {
+      "point": "qwenpaw.doctor",
+      "id": "context-baton-handoff"
+    }
+  ],
+  "meta": {
+    "tools": [
+      {
+        "name": "baton_inspect_budget",
+        "description": "Analyze session context token bloat, run the context-baton session FSM to verify safe rollover state, and quantify exact token savings over remaining turns.",
+        "icon": "🧮",
+        "requires_config": false
+      },
+      {
+        "name": "baton_seal_checkpoint",
+        "description": "Auto-redact secrets/credentials, enforce anti-duplicate & cooldown rotation guards, and seal an immutable SHA-256 Baton Handoff Packet into workspace storage.",
+        "icon": "🏃",
+        "requires_config": false
+      },
+      {
+        "name": "baton_verify_fidelity",
+        "description": "Audit a sealed Baton Handoff Packet for SHA-256 tamper integrity, dropped hard constraints, missing modified files, and residual secret leaks before switching sessions.",
+        "icon": "🛡️",
+        "requires_config": false
+      },
+      {
+        "name": "baton_resume_handoff",
+        "description": "Restore a compact, cold-start continuation prompt (<1,200 tokens) and Windows-safe single-line CLI launch prompt from any saved baton ID.",
+        "icon": "🔄",
+        "requires_config": false
+      }
+    ]
+  }
+}

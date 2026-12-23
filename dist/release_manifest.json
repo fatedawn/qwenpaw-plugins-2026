@@ -1,0 +1,26 @@
+[
+  {
+    "plugin_id": "context-baton-handoff",
+    "version": "1.0.0",
+    "zip_path": "D:\\chupianyun\\qwenpaw-entries\\dist\\qwenpaw-context-baton-handoff-v1.0.0.zip",
+    "files": 5,
+    "bytes": 14997,
+    "sha256": "7c2fb04eb1e3a26012b3b8d4ca28fcc0f3d354e23cef630908aa100e86542deb"
+  },
+  {
+    "plugin_id": "crawlkit-reader",
+    "version": "1.0.0",
+    "zip_path": "D:\\chupianyun\\qwenpaw-entries\\dist\\qwenpaw-crawlkit-reader-v1.0.0.zip",
+    "files": 6,
+    "bytes": 20855,
+    "sha256": "b888acda321749bdfc90c6f2a8e65215f9904574fcb78f0b83925570480529df"
+  },
+  {
+    "plugin_id": "inline-widget-studio",
+    "version": "1.0.0",
+    "zip_path": "D:\\chupianyun\\qwenpaw-entries\\dist\\qwenpaw-inline-widget-studio-v1.0.0.zip",
+    "files": 5,
+    "bytes": 15756,
+    "sha256": "e244072468ede204afadad3e92769550731d4a45fdbe1c331830605a85735bdf"
+  }
+]
