@@ -21,7 +21,9 @@
 ## 二、赛道二（3 件功能扩展插件）申报表单与社区帖文案
 
 ### P1：`crawlkit-reader`（CrawlKit 多站情报与网页降噪阅读插件）
-- **插件市场发布**：上传 `D:\chupianyun\qwenpaw-entries\dist\qwenpaw-crawlkit-reader-v1.0.0.zip`
+- **插件市场链接（已过审上线 ✅）**：`https://platform.agentscope.io/plugins/crawlkit-reader`
+- **社区介绍帖（已发布 ✅）**：`https://platform.agentscope.io/community/articles/7c9c8eca2c00b14fcdee6b7ce6db40dc`
+- **GitHub 源码**：`https://github.com/fatedawn/qwenpaw-plugins-2026`
 - **3 个可复现案例（照官方三段式填表）**：
   1. **案例 1（高噪声中英技术网页降噪与 Token 压缩）**
      - 输入与问题：向 `crawlkit_read_article` 传入含顶部导航、侧栏广告、`<script>` 追踪器、`<style>` 样式与正文表格/代码块的 HTML 页面，要求剥离噪声并估算 Token 节省率。
@@ -37,7 +39,9 @@
      - 实际运行结果：跨源共振列表命中 `agentscope-ai/QwenPaw`，导出文件实际 SHA-256 与 `.manifest.json` 逐字节一致。
 
 ### P2：`context-baton-handoff`（Context Baton 长会话接力省流插件）
-- **插件市场发布**：上传 `D:\chupianyun\qwenpaw-entries\dist\qwenpaw-context-baton-handoff-v1.0.0.zip`
+- **插件市场链接（已过审上线 ✅）**：`https://platform.agentscope.io/plugins/context-baton-handoff`
+- **社区介绍帖（已发布 ✅）**：`https://platform.agentscope.io/community/articles/0cc2619c072ba2808f35880ef6e85c3f`
+- **GitHub 源码**：`https://github.com/fatedawn/qwenpaw-plugins-2026`
 - **3 个可复现案例**：
   1. **案例 1（会话 FSM 安全态拦截与 97.7% 省流测算）**
      - 输入与问题：48,000 Token 的长会话，先在执行中状态（含 `• Thinking... (esc to interrupt)`）检测是否可切窗，再在完成态（含空闲提示符 `❯`）检测。
