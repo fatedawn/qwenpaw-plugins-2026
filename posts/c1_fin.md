@@ -16,4 +16,5 @@
 2. **多源财报口径冲突自动检测**：调用 `xcheck.py` 比对交易所年报与第三方终端数据，自动判定营收差异 0.2%（PASS）与净利润差异 6.8%（CONFLICT > 3% 阈值，退出码 2）。
 3. **缺季与亏损公司防幻觉边界测试**：仅传 3 季调用 `ttm_sum`、传负扣非利润调用 `pe_deducted_annualized`，均严格返回 `status: "not_meaningful"`（退出码 2），拒绝凑数与编造负 PE。
 
+- 魔搭 AgentHub 一键导入链接：[https://www.modelscope.cn/agents/dragon43pp/lean-financial-report-analyst](https://www.modelscope.cn/agents/dragon43pp/lean-financial-report-analyst)
 - GitHub 源码与自动化测试：[https://github.com/fatedawn/qwenpaw-plugins-2026](https://github.com/fatedawn/qwenpaw-plugins-2026)

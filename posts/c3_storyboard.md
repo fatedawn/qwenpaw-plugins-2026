@@ -16,4 +16,5 @@
 2. **Seedance 2.0 · 4:3 MiniDV 怀旧真人短片**：严格使用 `镜头1 / 镜头2 / 镜头3` 与器材缺陷描述（零 4K 冲突），实测 `passed=true, error_count=0`。
 3. **缺陷分镜 7 项废片规则拦截**：输入混入缺 `[负面]`、时间断档、总时长不匹配、超 12 字台词、固定/动态机位矛盾、缺漫剧排他、9:16 缺无字幕声明的缺陷分镜 → 脚本 100% 精准检出全部 7 条规则违规（退出码 2）并驱动自动修订。
 
+- 魔搭 AgentHub 一键导入链接：[https://www.modelscope.cn/agents/dragon43pp/tianji-storyboard-director](https://www.modelscope.cn/agents/dragon43pp/tianji-storyboard-director)
 - GitHub 源码与自动化测试：[https://github.com/fatedawn/qwenpaw-plugins-2026](https://github.com/fatedawn/qwenpaw-plugins-2026)

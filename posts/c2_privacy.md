@@ -19,4 +19,5 @@
 2. **语义一致占位符关联保真**：同一内网 IP 与手机号重复出现 2 次 → `total_findings=4, unique_entities=2`，两处稳定映射为同一编号占位符。
 3. **公开技术文档零误伤**：仅含公开版本号、域名与普通流水号的文档 → `total_findings == 0` 且 `original_sha256 == redacted_sha256`。
 
+- 魔搭 AgentHub 一键导入链接：[https://www.modelscope.cn/agents/dragon43pp/doc-share-privacy-guard](https://www.modelscope.cn/agents/dragon43pp/doc-share-privacy-guard)
 - GitHub 源码与自动化测试：[https://github.com/fatedawn/qwenpaw-plugins-2026](https://github.com/fatedawn/qwenpaw-plugins-2026)
