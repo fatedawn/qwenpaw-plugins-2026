@@ -14,8 +14,6 @@ import hashlib
 import json
 from pathlib import Path
 from typing import Any
-from urllib.parse import urlparse
-from urllib.request import Request, urlopen
 
 from qwenpaw.plugins import PluginContext
 from qwenpaw.plugins.commands import CommandContext, CommandResult, CommandSpec
@@ -24,29 +22,9 @@ from qwenpaw.plugins.tools import ToolContext, ToolResult, ToolSpec
 
 from .intel_store import IntelStore, parse_feed_payload, utc_now
 from .readability import extract_readable_markdown
+from .url_guard import _http_get_text
 
 
-DEFAULT_UA = "CrawlKitReader/1.0 (+https://github.com/fatedawn/crawlkit)"
-MAX_FETCH_BYTES = 2 * 1024 * 1024  # 2 MiB hard safety cap
-
-
-def _validate_http_url(url: str) -> str:
-    u = (url or "").strip()
-    parsed = urlparse(u)
-    if parsed.scheme not in ("http", "https") or not parsed.netloc:
-        raise ValueError(f"Only valid http:// or https:// URLs are supported (got: {u!r})")
-    return u
-
-
-def _http_get_text(url: str, timeout: float = 15.0) -> str:
-    safe_url = _validate_http_url(url)
-    req = Request(safe_url, headers={"User-Agent": DEFAULT_UA, "Accept": "*/*"})
-    with urlopen(req, timeout=timeout) as resp:
-        data = resp.read(MAX_FETCH_BYTES + 1)
-        if len(data) > MAX_FETCH_BYTES:
-            data = data[:MAX_FETCH_BYTES]
-        charset = resp.headers.get_content_charset() or "utf-8"
-        return data.decode(charset, errors="replace")
 
 
 class CrawlKitReaderPlugin:
