@@ -10,10 +10,10 @@
   {
     "plugin_id": "crawlkit-reader",
     "version": "1.0.0",
-    "zip_path": "D:\\chupianyun\\qwenpaw-entries\\dist\\qwenpaw-crawlkit-reader-v1.0.0.zip",
-    "files": 6,
-    "bytes": 20855,
-    "sha256": "b888acda321749bdfc90c6f2a8e65215f9904574fcb78f0b83925570480529df"
+    "zip_path": "dist/qwenpaw-crawlkit-reader-v1.0.0.zip",
+    "files": 7,
+    "bytes": 23960,
+    "sha256": "0ccfbd0bb82f2746d47e7d2c5264e80ecfeea483decd7adb65df84e23cebd362"
   },
   {
     "plugin_id": "inline-widget-studio",
