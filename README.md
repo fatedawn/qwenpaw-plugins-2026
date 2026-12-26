@@ -36,4 +36,4 @@ All 3 plugins pass official `python -m qwenpaw.plugins.check <dir> --runtime` an
 python -m pytest -v tests/
 ```
 
-License: Apache-2.0
+License: MIT (see [LICENSE](./LICENSE))
